@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#3b82f6">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="メモ帳">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="icon" href="icon.svg">
+<title>メモ帳</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header id="header-list" class="header">
+      <h1>メモ帳</h1>
+    </header>
+    <header id="header-editor" class="header hidden">
+      <button id="back-btn" class="icon-btn" type="button" aria-label="戻る">‹ 戻る</button>
+      <span id="save-status" class="save-status">保存済み</span>
+      <button id="delete-btn" class="icon-btn danger" type="button" aria-label="削除">削除</button>
+    </header>
+
+    <main id="list-view" class="view">
+      <ul id="note-list" class="note-list"></ul>
+      <p id="empty-message" class="empty-message">メモはまだありません。<br>右下の「＋」から新規作成できます。</p>
+    </main>
+
+    <main id="editor-view" class="view hidden">
+      <textarea id="note-editor" class="note-editor" placeholder="ここにメモを入力..."></textarea>
+    </main>
+  </div>
+
+  <button id="fab" class="fab" type="button" aria-label="新規メモ">＋</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
